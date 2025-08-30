@@ -1,6 +1,7 @@
 # 🌤️ Weather App
 
-<img width="1592" alt="image" src="https://github.com/user-attachments/assets/f31b0186-11e2-4eb0-a600-3b676373c04e" />
+<img width="1524" alt="image" src="https://github.com/user-attachments/assets/9b1ca115-83df-4fe3-9563-24bd60d410ec" />
+
 
 
 A modern weather application built with React, featuring smooth animations, clean UI design, and real-time weather data from OpenWeatherMap API.
